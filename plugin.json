@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "vit-ap-pyq-tutor",
+  "version": "0.1.0",
+  "description": "Evidence-first tutoring from authentic VIT-AP previous-year question papers.",
+  "author": {
+    "name": "PARDU"
+  },
+  "homepage": "https://pyqvitap.site/",
+  "repository": "https://github.com/sabarishwaran-v/pyqvitap",
+  "license": "MIT",
+  "keywords": [
+    "VIT-AP",
+    "previous-year questions",
+    "PYQ",
+    "study"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "VIT-AP PYQ Tutor",
+        "shortDescription": "Evidence-first PYQ tutoring",
+        "longDescription": "Teaches only from an authentic VIT-AP question-paper PDF or a verified PyqVitAp record. Every question is cited with the available paper metadata and PDF page; the tutor never invents questions.",
+        "developerName": "PARDU",
+        "category": "Education & Research",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Help me study from an authentic VIT-AP previous-year paper.",
+          "Find a VIT-AP PYQ only if you can verify the original PDF and cite its page.",
+          "Quiz me only with verified VIT-AP PYQs, with a source label for every question."
+        ]
+      },
+      "review": {
+        "prompts": [
+          "Help me solve an authentic VIT-AP PYQ and cite the paper and page.",
+          "Create a quiz using only VIT-AP PYQs that you can verify from original PDFs.",
+          "I need a CAT-1 PYQ for CSE2008. Do not invent a question if you cannot inspect a source PDF."
+        ]
+      },
+      "publication": {
+        "release_notes": "Initial open-source release of an evidence-first VIT-AP PYQ tutoring workflow."
+      }
+    }
+  }
+}
